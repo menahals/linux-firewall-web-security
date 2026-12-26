@@ -2,7 +2,7 @@
 
 ## Objective
 
-Use public key infrastructure to protect email authenticity, integrity and confidentiality, and validate trusted digital signatures and encrypted communications between two lab participants.
+Use public key infrastructure to protect email authenticity, integrity and confidentiality, and validate trusted digital signatures and encrypted communications between two participants.
 
 ## Implementation
 
