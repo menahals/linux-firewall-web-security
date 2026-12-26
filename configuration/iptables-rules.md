@@ -1,6 +1,6 @@
 # iptables configuration excerpts
 
-These reference excerpts reproduce the documented lab policy in readable form. Each numbered block represents a separate control experiment, not a single combined firewall to install. The protected host used an inbound/forward default-deny baseline and a loopback allow rule. Review rules from a local VM console before modifying an existing firewall; changing the INPUT policy can interrupt remote access.
+These reference excerpts reproduce the documented lab policy in readable form. Each numbered block represents a separate control experiment, not a single combined firewall to install. The protected host used an inbound/forward default-deny baseline and a loopback allow rule. 
 
 ## 1. ICMP source filtering
 
