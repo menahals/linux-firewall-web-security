@@ -36,6 +36,4 @@ Import the personal bundle in Thunderbird; trust the lab CA for identifying mail
 - Send an encrypted message and confirm that the intended recipient can decrypt it.
 - Send an encrypted, digitally signed reply and verify both security properties.
 
-Never commit private keys or PKCS#12 bundles, passwords, private communications or certificate artifacts containing personal identifiers.
-
 [Secure email case study](../case-studies/03-smime-email-security.md)
