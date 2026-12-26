@@ -44,6 +44,4 @@ The configuration was checked using Squid's configuration parser and the service
 
 The exercise demonstrates centralized egress policy enforcement, deny-by-default design, and validation of web-security controls using HTTP responses and access logs. URL-path, method and filename checks apply to traffic the proxy can inspect, such as the HTTP test traffic; HTTPS tunneling does not expose those encrypted fields. Extension filtering is a policy control rather than content-based malware detection.
 
-The Squid component was developed by my teammate as part of the collaborative project.
-
 [ACL configuration](../configuration/squid-acls.conf) · [Project overview](../README.md)
