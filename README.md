@@ -35,3 +35,6 @@ A hands-on network security engineering project implementing and validating laye
 
 Network security engineering · Stateful packet filtering · Access control · Rate limiting · Traffic analysis · Proxy policy enforcement · PKI · Certificate validation · Secure communications · Security testing and documentation
 
+---
+
+‼️ **Note:** This project is shared for career and portfolio purposes only. Reusing, copying, or submitting this work as your own, especially for academic credit, is not permitted and may violate academic integrity policies.
