@@ -35,8 +35,3 @@ A hands-on network security engineering project implementing and validating laye
 
 Network security engineering · Stateful packet filtering · Access control · Rate limiting · Traffic analysis · Proxy policy enforcement · PKI · Certificate validation · Secure communications · Security testing and documentation
 
-## Project context and contributions
-
-Completed as a collaborative Network Security and Forensics course project at Abu Dhabi University in November 2026. I implemented and tested the Linux firewall controls and collaborated on the S/MIME certificate and email security workflow. The Squid component was implemented by my teammate and is documented here as part of the integrated team project.
-
-Testing was performed in authorized virtual lab environments. Screenshots are selected from the original project evidence; the configuration excerpts document the lab controls, not a production deployment.
