@@ -27,7 +27,7 @@ Use public key infrastructure to protect email authenticity, integrity and confi
 
 ![CA trusted for identifying mail users in Thunderbird](../evidence/10-smime-ca-trust.png)
 
-The original correspondence and personal certificate screenshots are not published to protect participant identities and private communications. The results above are summarized from the original project report. The screenshot shows the CA trust configuration.
+The original correspondence and personal certificate screenshots are not published to protect the other participants identity and private communication. The results above are summarized from the original project report. The screenshot shows the CA trust configuration.
 
 ## Security application
 
