@@ -1,6 +1,6 @@
 # Lab evidence
 
-Original screenshots selected from the coursework report. The firewall screenshots show the public GitHub handle used as a lab username and private-range virtual lab addresses. The Squid client screenshots use a generic analyst account. No personal email messages, participant certificate identities, private keys, passwords, student IDs or teammate account names are included.
+Original screenshots selected from the coursework report. 
 
 | Evidence | What it shows |
 | --- | --- |
